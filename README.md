@@ -20,7 +20,7 @@
 - 💻 **Universiti Teknologi Malaysia (UTM)**  
   *Bachelor of Computer Science (Data Engineering) with Honours*  
   *2023 – Present*  
-  Currently a 2nd-year student focusing on programming, database systems, and software design.
+  Currently a 3rd-year student focusing on programming, database systems, and software design.
   
 📊 **Current Projects**  
 - Conducting a survey on improving and analyzing satisfaction aspects of the university's E-Learning hub  
